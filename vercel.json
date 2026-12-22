@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/eski.html", "destination": "/", "permanent": true },
+    { "source": "/aindex.html", "destination": "/", "permanent": true }
+  ]
+}
