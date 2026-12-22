@@ -857,6 +857,26 @@
   }
 
   bindWhatsappConversionTracking();
+
+  // ---------------------------------------------------------------------
+  // Google Ads dönüşüm takibi: Telefon (tel:) buton tıklamaları
+  // Dönüşüm işlemi: "Telefon tıklaması (site)" (Kişi hedefi)
+  var GOOGLE_ADS_PHONE_LABEL = 'CyxoCIOXoNIdELrOsIlE';
+
+  function trackPhoneConversion() {
+    if (typeof gtag === 'undefined') {
+      return;
+    }
+    gtag('event', 'conversion', {
+      send_to: GOOGLE_ADS_CONVERSION_ID + '/' + GOOGLE_ADS_PHONE_LABEL
+    });
+  }
+
+  // tel: linkleri sayfayı terk etmez (telefonun arama ekranı açılır),
+  // event beacon ile iletilir; ek gecikmeye gerek yok.
+  document.querySelectorAll('a[href^="tel:"]').forEach(function (button) {
+    button.addEventListener('click', trackPhoneConversion);
+  });
 </script>
 
 </body>
