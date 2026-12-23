@@ -91,15 +91,8 @@
     display:flex;align-items:center;justify-content:space-between;
     padding:0 16px;
   }
-  .logo-lockup{display:flex;flex-direction:column;line-height:1.1;}
-  .logo-lockup .top{
-    font-family:var(--font-display);color:var(--paper);
-    font-size:1.02rem;font-weight:700;letter-spacing:.01em;
-  }
-  .logo-lockup .bottom{
-    font-size:.62rem;font-weight:600;letter-spacing:.16em;
-    color:rgba(255,255,255,.6);text-transform:uppercase;margin-top:1px;
-  }
+  .logo-lockup{display:inline-flex;align-items:center;background:#fff;border-radius:var(--radius);padding:4px 10px;}
+  .logo-lockup img{display:block;height:40px;width:auto;}
   .topbar-call{
     display:flex;align-items:center;gap:8px;
     color:var(--paper);font-weight:600;font-size:.9rem;
@@ -466,10 +459,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="logo-lockup" href="/" aria-label="Sivrikaya Lojistik ana sayfa">
-      <span class="top">SİVRİKAYA</span>
-      <span class="bottom">Lojistik</span>
-    </a>
+    <a class="logo-lockup" href="/" aria-label="Sivrikaya Lojistik ana sayfa"><img src="/img/sivrikaya-logo.svg" alt="Sivrikaya Lojistik logosu" width="1024" height="387"></a>
     <a class="topbar-call" href="tel:+905340126622">
       <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h3l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
       <span class="full">+90 534 012 66 22</span>
@@ -607,6 +597,7 @@
    "@type": "MovingCompany",
    "name": "Sivrikaya Lojistik",
    "url": "https://sivrikayalojistik.com/",
+   "logo": "https://sivrikayalojistik.com/img/sivrikaya-logo-kare.png",
    "telephone": "+905340126622",
    "foundingDate": "2003",
    "address": {
